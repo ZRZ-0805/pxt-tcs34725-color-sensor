@@ -1,6 +1,6 @@
-{
+﻿{
     "name": "tcs34725-color-sensor",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "description": "TCS34725/TCS3400 颜色传感器（移植自 DFRobot_TCS 库），积木参照 Mind+ 颜色识别传感器。",
     "public": false,
     "license": "MIT",
