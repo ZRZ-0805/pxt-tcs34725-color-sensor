@@ -1,0 +1,10 @@
+{
+  "tcs34725|block": "颜色识别传感器",
+  "tcs34725.init|block": "初始化TCS34725颜色传感器 I2C地址 0x29",
+  "tcs34725.readColor|block": "读取TCS34725颜色传感器 %channel %gammaMode",
+  "tcs34725.ColorChannel.Red|block": "红",
+  "tcs34725.ColorChannel.Green|block": "绿",
+  "tcs34725.ColorChannel.Blue|block": "蓝",
+  "tcs34725.GammaMode.Gamma|block": "转GAMMA",
+  "tcs34725.GammaMode.NoGamma|block": "不转GAMMA"
+}

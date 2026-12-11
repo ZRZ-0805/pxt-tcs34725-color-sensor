@@ -10,6 +10,7 @@
     "files": [
         "README.md",
         "TCS34725.ts",
+        "_locales/zh-cn/tcs34725-color-sensor-strings.json",
         "_locales/en/tcs34725-color-sensor-strings.json"
     ],
     "testFiles": [
