@@ -2,7 +2,7 @@
 * TCS34725 颜色传感器，移植自 DFRobot_TCS Arduino 库
 * (https://gitee.com/DFRobot/DFRobot_TCS)，积木参照 Mind+「颜色识别传感器」。
 */
-//% weight=100 color=#FF6B35 icon="\uf0e7" block="Color Sensor"
+//% weight=100 color=#FF6B35 icon="\uf1fb" block="Color Sensor"
 namespace tcs34725 {
     // ---- 寄存器（同 DFRobot_TCS34.h）----
     const CMD = 0x80;               // TCS34_COMMAND_BIT
