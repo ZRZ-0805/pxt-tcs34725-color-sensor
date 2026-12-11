@@ -1,5 +1,7 @@
 # tcs34725-color-sensor
 
+![TCS34725 color sensor / 颜色识别传感器](product.png)
+
 TCS34725 颜色传感器 MakeCode 积木库，驱动移植自 DFRobot Arduino 库
 [DFRobot_TCS](https://gitee.com/DFRobot/DFRobot_TCS)，积木参照 Mind+「颜色识别传感器 0.0.3」。
 支持中文 / English（_locales）。
